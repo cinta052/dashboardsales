@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Penjualan",
+  "description": "Dashboard modern dan interaktif untuk visualisasi data penjualan dari Google Sheet menggunakan Google Apps Script API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
